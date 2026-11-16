@@ -1,0 +1,14 @@
+clang-format -i /Users/user/olymp/task2c/task2c/Errors.hpp
+/Users/user/olymp/task2c/task2c/Fleet.hpp
+/Users/user/olymp/task2c/task2c/Fleet.cpp
+/Users/user/olymp/task2c/task2c/Inventory.hpp
+/Users/user/olymp/task2c/task2c/Inventory.cpp
+/Users/user/olymp/task2c/task2c/main.cpp
+/Users/user/olymp/task2c/task2c/ModelSpec.hpp
+/Users/user/olymp/task2c/task2c/Registry.hpp
+/Users/user/olymp/task2c/task2c/ServiceCenter.hpp
+/Users/user/olymp/task2c/task2c/ServiceCenter.cpp
+/Users/user/olymp/task2c/task2c/Things.hpp
+/Users/user/olymp/task2c/task2c/Things.cpp
+/Users/user/olymp/task2c/task2c/Transport.hpp
+/Users/user/olymp/task2c/task2c/Transport.cpp
